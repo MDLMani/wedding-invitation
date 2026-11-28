@@ -1,0 +1,15 @@
+Mathurusami ⋈ Tamilpavai | Wedding Invitation
+
+Tap to open the cover and view our wedding invitation.
+
+https://mdlmani.github.io/wedding-invitation
+
+----------------------------------------
+HOW TO SEND ON WHATSAPP
+1. Host this folder on any HTTPS site (Netlify Drop, GitHub Pages, etc.).
+2. Set the public URL, then rebuild with:
+   node scripts/build-invitation-whatsapp.js --base-url=https://YOUR-HOST/wedding-invitation
+3. Paste the link in WhatsApp. Preview should show the invitation COVER.
+4. When guests tap the link, they open the cover first, then the invitation.
+
+Share folder: /home/mdlmani/Desktop/Album_gallery/output/wedding-invitation

@@ -1,0 +1,8 @@
+{
+  "title": "Mathurusami ⋈ Tamilpavai | Wedding Invitation",
+  "description": "Tap to open the cover and view our wedding invitation.",
+  "baseUrl": "https://mdlmani.github.io/wedding-invitation",
+  "entry": "index.html",
+  "ogImage": "og-cover.jpg",
+  "flow": "cover → invitation"
+}
